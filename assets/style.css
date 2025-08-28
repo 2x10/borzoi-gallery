@@ -1,0 +1,32 @@
+* {
+    font: 44px Arial, sans-serif;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+}
+
+img {
+    border-radius: 30px;
+    padding: 10px;
+    border-color: black;
+    border-width: 2px;
+}
+
+.line {
+    height: 1px;
+    width: 100%;
+    background-color: white;
+}
+
+
+.line-small {
+    height: 1px;
+    width: 35%;
+    background-color: white;
+}

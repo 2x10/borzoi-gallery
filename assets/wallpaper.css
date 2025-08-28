@@ -1,0 +1,28 @@
+.css-selector {
+  background: linear-gradient(15deg, #10eeb5, #dd2ed6, #64ea92);
+  background-size: 600% 600%;
+  -webkit-animation: AnimationName 37s ease infinite;
+  -moz-animation: AnimationName 37s ease infinite;
+  -o-animation: AnimationName 37s ease infinite;
+  animation: AnimationName 37s ease infinite;
+}
+@-webkit-keyframes AnimationName {
+  0%{background-position:0% 83%}
+  50%{background-position:100% 18%}
+  100%{background-position:0% 83%}
+}
+@-moz-keyframes AnimationName {
+  0%{background-position:0% 83%}
+  50%{background-position:100% 18%}
+  100%{background-position:0% 83%}
+}
+@-o-keyframes AnimationName {
+  0%{background-position:0% 83%}
+  50%{background-position:100% 18%}
+  100%{background-position:0% 83%}
+}
+@keyframes AnimationName {
+  0%{background-position:0% 83%}
+  50%{background-position:100% 18%}
+  100%{background-position:0% 83%}
+}
