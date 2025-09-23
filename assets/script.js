@@ -13,5 +13,3 @@ async function loadDogs(amount) {
         gallery.appendChild(img);
     });
 }
-
-loadDogs(10);
