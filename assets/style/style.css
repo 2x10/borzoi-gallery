@@ -99,6 +99,20 @@ body
     opacity: 0;
 }
 
+#rate-limit-toast button 
+{
+    border: 0;
+    background-color: #00000000;
+
+    width: auto;
+    height: auto;
+}
+#rate-limit-toast button:hover
+{
+    background-color: #00000000;
+    text-decoration: underline;
+}
+
 #rate-limit-toast.show {
     opacity: 1;
 }
