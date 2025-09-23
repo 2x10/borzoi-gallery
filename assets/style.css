@@ -1,9 +1,39 @@
 * {
     font: 44px Arial, sans-serif;
+    color: white;
 }
 
-h1 {
-    color: white;
+body 
+{
+    margin: 0;
+    padding: 0;
+}
+
+.header
+{
+    font-size: 40px;
+}
+
+.header img 
+{
+    width:40px;
+    height:40px;
+}
+
+button 
+{
+    font-size: 30px;
+    padding: 10px;
+    width: 500px;
+    background-color: #0000003f;
+    border-radius: 10px;
+    border: 2px #FFF solid;
+    color: #FFF;
+}
+
+button:hover
+{
+    background-color: #000
 }
 
 p {
@@ -11,22 +41,35 @@ p {
     font-size: 20px;
 }
 
-img {
-    border-radius: 30px;
-    padding: 10px;
-    border-color: black;
-    border-width: 2px;
-}
-
 .line {
     height: 1px;
     width: 100%;
     background-color: white;
+    margin: 20px 0;
 }
 
+body
+{
+    text-align: center;
+}
 
-.line-small {
-    height: 1px;
-    width: 35%;
-    background-color: white;
+#dog-gallery 
+{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centers horizontally */
+  gap: 15px;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+#dog-gallery img 
+{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+
+    padding: 10px;
+    border-radius: 30px;
+    transition: transform 0.3s;
 }

@@ -1,27 +1,31 @@
-<html>
-<head>
-  <title>Borzoi dog</title>
-  <link rel="stylesheet" href="./assets/wallpaper.css">
-  <link rel="stylesheet" href="./assets/style.css">
+<!DOCTYPE html>
 
-</head>
+<html lang="en">
+  <head>
+    <title>Borzoi dog</title>
+    <link rel="stylesheet" href="assets/wallpaper.css">
+    <link rel="stylesheet" href="assets/style.css">
 
-<body class="css-selector">
-    <center>
-    <h1>borzoi.com</h1>
+    <script src="assets/script.js"></script>
+  </head>
+
+  <body class="css-selector">
+
+    <h1 class="header">borzoi-gallery <a href="" alt="view source code"><img src="assets/images/github.png"></a></h1>
     <div class="line"></div>
     <p>this is the borzoi only zone</p>
     <p>if you are not a borzoi you'll be cooked</p>
     <div class="line"></div>
-    <img title="look at his funky nose:D" src="assets/images/dog1.png">
-    <img title="why is his head so small like idk" src="assets/images/dog2.png">
-    <img title="he just looks retarded idk" src="assets/images/dog3.png">
-    <img title="this one looks retarded aswell lol" src="assets/images/dog4.png">
-    <img title="he is barkin at ur mom" src="assets/images/dog5.png">
-    <div title="" class="line"></div>
     
-    </center>
-</body>
+    <button onclick="loadDogs(24)">Load borzoi</button>
 
+    <div class="line"></div>
+    <div id="dog-gallery"></div>
 
+    <script>
+      loadDogs(24)
+    </script>
+
+    <div class="line"></div>
+  </body>
 </html>
