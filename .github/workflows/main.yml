@@ -32,5 +32,5 @@ jobs:
         mkdir -p ~/.ssh
         echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
         chmod 600 ~/.ssh/id_rsa
-        ssh-keyscan -H tail78ffe5.ts.net >> ~/.ssh/known_hosts
-        rsync -avz --delete ./ dev@tail78ffe5.ts.net:/var/www/borzoi.voidence.cc/
+        ssh-keyscan -H void.tail78ffe5.ts.net >> ~/.ssh/known_hosts
+        rsync -avz --delete ./ dev@void.tail78ffe5.ts.net:/var/www/borzoi.voidence.cc/
